@@ -1,0 +1,41 @@
+PRACTICAL 3 — DEPARTMENT OF COMPUTER SCIENCE WEBPAGE
+
+Purpose
+This HTML program creates an informational webpage for the Department of Computer Science at Chitkara University. It uses HTML sections and semantic elements to organize information about the department, its learning areas and student details.
+
+What the code does
+- Declares an HTML5 document, sets the page language to English, and defines UTF-8 character encoding and viewport settings.
+- Sets the browser-tab title to “Department of Computer Science”.
+- Displays the university name, department name and campus location in the header.
+- Creates a navigation bar with links to Home, About, Courses and Contact. Each link points to a section on the same page.
+- Uses a main element to contain the primary webpage content.
+- The Home section introduces the Department of Computer Science and describes its focus on technical knowledge, programming and problem-solving.
+- The About section contains two article elements:
+  - Our Mission: describes the department's educational mission.
+  - Learning Environment: describes practical sessions, classroom activities, programming exercises and technical projects.
+- The Areas of Learning section displays an unordered list containing Web Development, Programming Fundamentals, Database Management, Computer Networks and Software Development.
+- Uses an aside element to display additional information encouraging participation in workshops, coding competitions and practical learning activities.
+- The Contact section displays student information, including name, roll number and university, and provides a link to the official Chitkara University website.
+- Uses horizontal rules to visually separate major parts of the page.
+- Adds a footer crediting the creator.
+
+Important HTML elements and concepts
+- <!DOCTYPE html>: declares an HTML5 document.
+- <html lang="en">: identifies the document language.
+- <meta charset="UTF-8">: sets the character encoding.
+- Viewport meta tag: helps the page fit mobile device screens.
+- <title>: sets the browser-tab title.
+- <header> and <footer>: define introductory and closing page areas.
+- <nav>: groups the page navigation links.
+- <a href="#..."> and section id attributes: create in-page navigation by linking to matching section IDs.
+- <main>: identifies the main content of the page.
+- <section>: groups related information into sections.
+- <article>: groups self-contained content, used here for the mission and learning environment.
+- <ul> and <li>: create the unordered list of learning areas.
+- <aside>: marks supporting information related to the main content.
+- <b>: displays the student-information labels in bold.
+- <hr>: provides a thematic break between content areas.
+- <a href="https://www.chitkara.edu.in/" target="_blank">: links to the university website and requests opening it in a new tab.
+
+Result
+A multi-section Department of Computer Science webpage with internal navigation, department information, a list of learning areas, supporting information and student details. The uploaded code does not include CSS styling or JavaScript; the page uses the browser's default HTML presentation.

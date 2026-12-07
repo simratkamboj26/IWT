@@ -1,0 +1,28 @@
+PRACTICAL 21 — CROSS-BROWSER TESTING WEBPAGE
+
+Purpose
+This HTML program creates a university website layout that can be checked in different web browsers. It links to an external CSS file for presentation.
+
+What the code does
+- Sets the page title to “Cross-Browser Testing”.
+- Links the external stylesheet style21.css.
+- Displays a university header and tagline.
+- Creates navigation links to Home, About, Courses and Contact sections.
+- Uses a main element containing four sections.
+- The Home section introduces the university and displays a campus image from campus.jpg.
+- Sets the image's alternative text, width and height, and uses loading="lazy" so the browser can defer loading it until it is needed.
+- The About section describes the university.
+- The Courses section groups three course names in div elements with course-related classes.
+- The Contact section displays an email address.
+- Adds a footer identifying the experiment and student.
+
+Important HTML and web concepts
+- External CSS linking with <link rel="stylesheet" href="style21.css">.
+- Semantic elements: header, nav, main, section and footer.
+- Fragment navigation: href="#home" and matching section id attributes.
+- Image attributes: src, alt, width, height and loading="lazy".
+- Class attributes provide styling hooks for CSS.
+- Cross-browser testing means checking that a webpage's appearance and behavior remain consistent in different browsers; the HTML file itself does not automate those tests.
+
+Result
+A university information webpage intended for browser compatibility checking. Keep style21.css and campus.jpg in the same practical folder, or update their paths accordingly.

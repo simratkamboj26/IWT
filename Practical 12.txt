@@ -1,0 +1,25 @@
+PRACTICAL 12 — STUDENT PROFILE USING EXTERNAL CSS
+
+Purpose
+This HTML program presents a student profile and academic/contact details while linking to a separate CSS stylesheet.
+
+What the code does
+- Links the external stylesheet style12.css.
+- Displays a header with the Student Profile heading and university name.
+- Creates a main area containing three sections: Personal Information, Academic Details and Contact Information.
+- Shows the student's name, roll number, university and campus.
+- Displays course and year details.
+- Provides a link to the Chitkara University website that opens in a new tab.
+- Includes a text input for an email address and a Submit button.
+- Adds a footer identifying the webpage.
+
+Important HTML and CSS concepts
+- External stylesheet linking with <link rel="stylesheet" href="style12.css">.
+- Semantic grouping using header, main, section and footer.
+- Class selectors are referenced through classes such as profile, academic and contact.
+- An id is used for the roll-number paragraph.
+- Hyperlinks use <a href>.
+- Form controls include an input and button.
+
+Result
+A student-profile webpage whose visual design is controlled by style12.css. Keep the HTML and CSS file together in the same practical folder.

@@ -1,0 +1,31 @@
+PRACTICAL 23 — CHITKARA UNIVERSITY STUDENT WEBSITE
+
+Purpose
+This HTML program creates a structured university website with navigation, an introduction, course information and contact details.
+
+What the code does
+- Sets the document language, character encoding and viewport.
+- Adds a meta description for the webpage.
+- Sets the browser-tab title and links the external stylesheet style23.css.
+- Displays the university name and tagline in a header.
+- Creates a navigation bar with an accessible label and links to Home, About, Courses and Contact.
+- Uses a main element to group the page's content sections.
+- The Home section welcomes visitors and displays campus.jpg with alternative text and specified dimensions.
+- The About section describes the university's focus on education, practical learning and student development.
+- The Courses section lists Computer Science, Mechanical Engineering and Electronics Engineering.
+- The Contact section displays an email address and a link to the official university website.
+- Uses target="_blank" to request opening the external link in a new tab and rel="noopener noreferrer" for safer link behavior.
+- Adds a footer identifying the experiment and student.
+
+Important HTML concepts
+- Meta description: provides a short description of the page.
+- External stylesheet: style23.css controls the page's visual appearance.
+- Semantic elements: header, nav, main, section and footer.
+- aria-label: gives the navigation region an accessible name.
+- id and href="#...": connect navigation links to page sections.
+- <ul> and <li>: create the course list.
+- <img> with alt, width and height: displays an image with alternative text and dimensions.
+- <a href>: creates a hyperlink.
+
+Result
+A university website with four navigable sections, a campus image, a course list and contact information. Keep style23.css and campus.jpg at the paths referenced by the HTML.

@@ -1,0 +1,27 @@
+PRACTICAL 20 — COLLEGE WEBSITE
+
+Purpose
+This HTML program creates a basic college website with navigation links and separate sections for general information, courses and contact details.
+
+What the code does
+- Sets the page title to “College Website”.
+- Links an external stylesheet named style20.css.
+- Displays a header with the Chitkara University name and a welcome message.
+- Creates a navigation bar with links to the Home, About, Courses and Contact sections.
+- Uses a main element to contain four sections, each with a matching id.
+- The Home section welcomes visitors and introduces the website.
+- The About section provides a short description of the university.
+- The Courses section lists Computer Science, Mechanical Engineering and Electrical Engineering.
+- The Contact section provides a link to the official Chitkara University website.
+- Adds a footer containing the creator's name and roll number.
+
+Important HTML and CSS concepts
+- External CSS: the page links style20.css using <link rel="stylesheet" href="style20.css">.
+- Semantic structure: header, nav, main, section and footer.
+- In-page navigation: links such as href="#courses" point to sections with matching id attributes.
+- Unordered lists: <ul> and <li> display the course names.
+- Hyperlinks: <a href> links to page sections and the university website.
+- The class="content" attribute is used on sections as a CSS styling hook.
+
+Result
+A simple multi-section college website with navigation, course information and an external university link. Keep style20.css in the same practical folder as the HTML file so the stylesheet reference works.

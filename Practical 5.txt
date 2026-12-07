@@ -1,0 +1,27 @@
+PRACTICAL 5 — CHITKARA UNIVERSITY EVENT PAGE
+
+Purpose
+This HTML program presents information about Chitkara Lit Fest 2026 and demonstrates embedding online media and linking to social platforms.
+
+What the code does
+- Sets the page title to “Chitkara University Event”.
+- Displays the university name, event title, tagline, date and location in a header.
+- Adds navigation links to the About Event, Gallery, Audio, Video and Social Media sections.
+- Describes the literary and cultural festival in an About section.
+- Displays three event-gallery images using externally hosted image URLs.
+- Embeds a YouTube performance using an <iframe> in the Audio section.
+- Provides a separate link to open the YouTube video.
+- Embeds another YouTube video in the Event Video section.
+- Lists links to Instagram, Facebook, YouTube and LinkedIn.
+- Includes the official university website and a footer.
+
+Important HTML elements and concepts
+- <header>, <nav>, <section> and <footer>: semantic page structure.
+- id attributes and href="#...": navigation to sections within the same page.
+- <img src="..." alt="...">: externally hosted images with alternative text.
+- <iframe>: embeds external media such as YouTube videos.
+- target="_blank": requests opening a link in a new tab.
+- rel="noopener noreferrer": adds a security/privacy-related relationship value to links opened in a new tab.
+
+Result
+An event webpage containing event information, an image gallery, embedded video content and social-media links.

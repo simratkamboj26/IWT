@@ -1,0 +1,28 @@
+PRACTICAL 19 — BOOTSTRAP STUDENT PORTAL
+
+Purpose
+This HTML program builds a responsive student portal using Bootstrap components and utility classes, with a feedback form handled by JavaScript.
+
+What the code does
+- Loads Bootstrap 5.3.3 CSS and its JavaScript bundle from a CDN.
+- Creates a responsive dark-blue navigation bar with a brand name and a collapsible menu button.
+- Uses Bootstrap's collapse-related data attributes to connect the menu button to the navigation menu.
+- Provides Home, Courses and Contact navigation links.
+- Displays a centered welcome heading and introductory text.
+- Creates three responsive service cards: My Courses, Examination and Results.
+- Uses Bootstrap grid classes to arrange the cards across different screen widths.
+- Creates a student feedback form with name, email and feedback fields.
+- Displays a message area for the form response.
+- Uses JavaScript to listen for the form's submit event, prevent normal submission, display a confirmation message and reset the form.
+- Adds a dark footer.
+
+Important concepts
+- Bootstrap CDN imports.
+- Navbar, navbar-toggler and collapse classes.
+- Bootstrap grid classes such as row, col-12, col-md-6 and col-lg-4.
+- Card, card-body and utility classes.
+- Form controls and labels.
+- JavaScript addEventListener, event.preventDefault(), textContent and form.reset().
+
+Result
+A responsive student portal with a collapsible navigation menu, service cards and a feedback form that displays a success message without reloading the page.

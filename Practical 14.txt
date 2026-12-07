@@ -1,0 +1,26 @@
+PRACTICAL 14 — FOOD MENU PAGE
+
+Purpose
+This HTML program creates a food-menu webpage showing three food items with images, descriptions and prices.
+
+What the code does
+- Links the external stylesheet style14.css.
+- Displays a header with the title “Food Corner” and a short menu introduction.
+- Adds a main heading called “Our Menu”.
+- Groups the food items inside a div with class="menu-container".
+- Creates three food cards:
+  - Cheese Pizza, with pizza.jpg, a description and a price of ₹199.
+  - Veg Burger, with burger.jpg, a description and a price of ₹99.
+  - White Sauce Pasta, with pasta.jpg, a description and a price of ₹149.
+- Uses alt text on each image to describe the food.
+- Adds a footer with the creator's name and roll number.
+
+Important HTML and CSS concepts
+- External stylesheet linking with style14.css.
+- <div> elements and class attributes group and identify menu containers and food cards.
+- <img src="..." alt="..."> displays local image files and supplies alternative text.
+- Headings and paragraphs organize each menu item.
+- The image paths are relative paths, so the JPG files need to be in the same directory as this HTML file unless the paths are changed.
+
+Result
+A menu page showing three food cards. Practical14.html depends on style14.css, pizza.jpg, burger.jpg and pasta.jpg being available at the referenced relative paths.

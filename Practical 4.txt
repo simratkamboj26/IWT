@@ -1,0 +1,29 @@
+PRACTICAL 4 — UNIVERSITY COURSE INFORMATION PORTAL
+
+Purpose
+This HTML program builds a university course-information page using sections, navigation links, lists and a table.
+
+What the code does
+- Sets the page title to “Course Information - Chitkara University”.
+- Displays the university name, portal heading and campus location.
+- Creates a navigation bar with links to page sections: Home, Courses, Subjects and Course Details.
+- Uses section elements with matching id values so the navigation links jump to the relevant sections.
+- Introduces the course-information portal in a welcome section.
+- Lists available programmes, including B.Tech, BBA and BCA. The B.Tech item contains a nested list of engineering branches.
+- Displays computer-science subjects in an ordered list.
+- Creates a course-details table with columns for course name, duration and level, and rows for B.Tech CSE, BBA and BCA.
+- Adds a useful link to the university website and a “Back to Top” link.
+- Includes student information in the footer.
+
+Important HTML elements and concepts
+- <nav> and anchor links such as href="#courses": in-page navigation.
+- <section id="...">: groups related content and provides link destinations.
+- <ul> with a nested <ul>: nested unordered lists.
+- <ol>: numbered list.
+- <table>, <tr>, <th> and <td>: tabular information.
+- <a href>: external and internal hyperlinks.
+- <header> and <footer>: page header and footer.
+- <hr>: separates content areas.
+
+Result
+A multi-section university portal that presents programmes, subjects and course details in a table.

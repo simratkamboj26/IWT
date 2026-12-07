@@ -1,0 +1,23 @@
+PRACTICAL 11 — CSS STYLING AND STUDENT PROFILE
+
+Purpose
+This HTML page demonstrates several ways to apply CSS while presenting a simple student profile.
+
+What the code does
+- Links an external stylesheet named style11.css.
+- Also includes internal CSS that centers and colors h2 headings and styles the details class.
+- Displays a university header and a Student Profile heading.
+- Groups the student's name, roll number and university in a div with class="details".
+- Applies inline CSS to a welcome paragraph to make it green and bold.
+- Displays an Explore More button and a footer with the location.
+
+Important CSS concepts demonstrated
+- External CSS: linked through <link rel="stylesheet" href="style11.css">.
+- Internal CSS: rules written inside the page's <style> element.
+- Inline CSS: a style attribute applied directly to one paragraph.
+- Element selector: h2.
+- Class selector: .details.
+- CSS properties shown include color, text-align, background-color, padding and border-radius.
+
+Result
+A student-profile page demonstrating external, internal and inline CSS styling. The external file style11.css must remain alongside this HTML file for the linked styles to load.

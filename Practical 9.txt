@@ -1,0 +1,29 @@
+PRACTICAL 9 — STUDENT PORTAL WITH INTERNAL CSS AND JAVASCRIPT
+
+Purpose
+This HTML program builds a styled student portal and demonstrates internal CSS, buttons, a feedback form and JavaScript form handling.
+
+What the code does
+- Sets the page title to “Chitkara University Student Portal”.
+- Defines CSS inside a <style> element in the document head.
+- Styles the body, header, navigation, links, main area, sections, buttons, form controls, footer and feedback message.
+- Displays navigation links to Home, Profile, Academics and Feedback.
+- Shows a welcome section with a Get Started button that displays a JavaScript alert.
+- Displays student profile information and a View Profile button with an alert.
+- Lists academic subjects and provides a View Subjects button with an alert.
+- Creates a feedback form with student name, email and feedback fields.
+- Uses the showMessage(event) JavaScript function to prevent the default form submission, display a success message and clear the three form fields.
+- Includes a footer.
+
+Important concepts
+- Internal CSS: styles are written inside the HTML document's <style> element.
+- CSS selectors: element selectors such as body and header, and an ID selector such as #message.
+- CSS properties: font-family, colors, padding, margin, text-align, border-radius and cursor.
+- onclick: runs JavaScript when a button is clicked.
+- onsubmit: runs JavaScript when the form is submitted.
+- event.preventDefault(): stops the browser's default form-submission action.
+- document.getElementById(): finds an element by its id.
+- innerHTML and value: update message content and form-field values.
+
+Result
+A styled student portal with interactive buttons and a feedback form that displays a confirmation message without navigating away.

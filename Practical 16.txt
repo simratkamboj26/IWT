@@ -1,0 +1,25 @@
+PRACTICAL 16 — CSS PSEUDO-CLASSES AND PSEUDO-ELEMENTS
+
+Purpose
+This HTML page provides examples of interface elements that can be styled using CSS pseudo-selectors in the linked stylesheet.
+
+What the code does
+- Links style16.css.
+- Displays a header introducing CSS pseudo-classes and pseudo-elements.
+- Places examples inside a section with class="container".
+- Displays a heading with class="heading" and a paragraph with class="description".
+- Adds a button with class="hover-button" for a hover example.
+- Adds a text input for a focus example.
+- Provides a link to the Chitkara University website.
+- Displays a list containing HTML, CSS and JavaScript.
+- Includes a footer.
+
+Important concepts
+- External stylesheet linking.
+- Classes provide selectors for CSS rules.
+- Pseudo-classes represent an element state or condition, commonly :hover and :focus.
+- Pseudo-elements target a specific part of an element, commonly ::before and ::after; their styling rules belong in the CSS file.
+- The HTML supplies the elements to which the pseudo-selector rules can apply.
+
+Result
+A demonstration page for pseudo-selector examples. The actual pseudo-class and pseudo-element effects are defined in style16.css.

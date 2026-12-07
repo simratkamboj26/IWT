@@ -1,0 +1,23 @@
+PRACTICAL 17 — CSS TRANSFORMS, TRANSITIONS AND ANIMATIONS
+
+Purpose
+This HTML page provides examples for demonstrating CSS transform, transition and keyframe-animation effects.
+
+What the code does
+- Links the external stylesheet style17.css.
+- Displays a header titled “CSS Transforms and Animations”.
+- Places four demonstration cards inside a main container.
+- The Transform Effect card contains a box with class="transform-box".
+- The Transition Effect card contains a button with class="transition-button".
+- The Keyframe Animation card contains a div with class="animation-box".
+- The Image Animation card displays technology.jpg with alternative text and class="animated-image".
+- Adds a footer with the creator's name and roll number.
+
+Important CSS concepts
+- Transform: changes an element's visual position, rotation, scale or skew.
+- Transition: animates a CSS property change over a specified duration, often triggered by hover.
+- Keyframes: define stages of an animation that can be applied using animation properties.
+- Class selectors connect the HTML examples to the rules in style17.css.
+
+Result
+A page containing separate examples for transforms, transitions, keyframe animation and image animation. The effects are defined in style17.css, and technology.jpg is required for the image example.

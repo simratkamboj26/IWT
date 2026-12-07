@@ -1,0 +1,28 @@
+PRACTICAL 8 — COMPUTER SCIENCE COURSE INFORMATION PAGE
+
+Purpose
+This HTML program creates an informational webpage for the Computer Science and Engineering department.
+
+What the code does
+- Sets metadata for character encoding, viewport, page description, keywords and author.
+- Sets a descriptive browser-tab title and links to the university favicon.
+- Displays the university name, department name and campus location.
+- Creates navigation links to Home, About, Courses, Subjects and Contact sections.
+- Uses a main element to contain the primary page content.
+- Describes the Computer Science course in a section and article.
+- Lists areas such as software development, web development, artificial intelligence and data science.
+- Displays important subjects in a numbered list.
+- Uses an aside to explain reasons to choose Computer Science.
+- Provides a link to the official university website.
+- Displays student information and copyright text in the footer.
+
+Important HTML elements and concepts
+- <meta name="description">, keywords and author: descriptive document metadata.
+- <link rel="icon">: favicon reference.
+- <header>, <nav>, <main>, <section>, <article>, <aside> and <footer>: semantic HTML structure.
+- id attributes and fragment links: in-page navigation.
+- <ul> and <ol>: unordered and ordered lists.
+- <a>: hyperlink.
+
+Result
+A structured department-information page that uses semantic HTML elements and lists to organize course information.

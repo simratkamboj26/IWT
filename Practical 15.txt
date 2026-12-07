@@ -1,0 +1,23 @@
+PRACTICAL 15 — RESPONSIVE COLLEGE WEBPAGE
+
+Purpose
+This HTML program creates a college webpage layout with navigation, a main content area and a sidebar, using an external stylesheet.
+
+What the code does
+- Links the external stylesheet style15.css.
+- Displays a header titled “My College Website” with a tagline.
+- Creates a navigation bar with Home, About, Courses and Contact links.
+- Places the main content inside a container.
+- Uses a content section to introduce the college.
+- Uses an aside with class="sidebar" to display latest updates, including admissions, events and examination schedule.
+- Adds a footer with the creator's name and roll number.
+
+Important HTML and CSS concepts
+- External CSS through the link element.
+- Semantic HTML elements: header, nav, main, section, aside and footer.
+- Classes such as container, content and sidebar provide styling hooks.
+- Navigation links use anchor elements.
+- The separation between content and sidebar is a common webpage layout pattern; the actual responsive behavior is defined in style15.css.
+
+Result
+A college webpage with a navigation bar, main content and a latest-updates sidebar. The external stylesheet controls its layout and responsiveness.

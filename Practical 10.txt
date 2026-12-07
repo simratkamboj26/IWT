@@ -1,0 +1,27 @@
+PRACTICAL 10 — ACCESSIBLE STUDENT PORTAL
+
+Purpose
+This HTML program creates an accessible student portal using semantic HTML, accessibility attributes, CSS focus styles and JavaScript form handling.
+
+What the code does
+- Sets the page title and includes character-set and viewport metadata.
+- Defines internal CSS for typography, page colors, header, navigation, links, focus indicators, skip link, sections, buttons, inputs, textarea, footer and status message.
+- Adds a “Skip to Main Content” link that becomes visible when focused.
+- Uses a navigation landmark with an accessible label.
+- Uses headings and sections with aria-labelledby references.
+- Displays university and student information.
+- Shows academic subjects in a list.
+- Creates a feedback form with labelled name, email and feedback controls.
+- Uses a paragraph with role="status" and aria-live="polite" to provide a status-message area.
+- Uses JavaScript to prevent normal form submission, display a success message with textContent and reset the form.
+
+Important concepts
+- Semantic HTML landmarks: header, nav, main, section and footer.
+- Accessibility attributes: aria-label, aria-labelledby, role and aria-live.
+- Skip link: helps keyboard users jump directly to the main content.
+- CSS :focus styling: makes focused links and controls easier to see.
+- Labels connected to controls using for and id.
+- JavaScript addEventListener("submit", ...), event.preventDefault(), textContent and form.reset().
+
+Result
+A student portal designed with keyboard navigation and assistive-technology support in mind, plus a working feedback confirmation interaction.

@@ -1,0 +1,37 @@
+PRACTICAL 24 — BOOTSTRAP STUDENT PORTAL WITH CONTACT FORM
+
+Purpose
+This HTML program creates a student portal using Bootstrap 5, an external stylesheet and JavaScript form handling.
+
+What the code does
+- Sets the document language, character encoding, viewport and meta description.
+- Sets the page title to “Chitkara University | Student Portal”.
+- Loads Bootstrap 5.3.3 CSS from a CDN and links the external stylesheet style24.css.
+- Creates a responsive Bootstrap navigation bar with the university brand and links to Home, About, Courses, Facilities and Contact.
+- Includes a collapsible navigation menu controlled by a Bootstrap navbar toggler button.
+- Displays a hero section with a welcome heading, tagline and an Explore Courses button that links to the Courses section.
+- Adds an About section describing the university.
+- Displays three course cards: Computer Science, Mechanical Engineering and Electronics Engineering.
+- Uses Bootstrap grid classes to arrange the course cards.
+- Displays three facilities: Library, Computer Labs and Sports.
+- Creates a contact form with Full Name, Email Address and Message fields.
+- Uses required on all three fields and minlength="3" on the name field.
+- Provides a feedback paragraph with role="status" for the submission confirmation.
+- Loads the Bootstrap JavaScript bundle from a CDN.
+- Uses JavaScript to listen for the contact form's submit event, prevent the browser's normal form submission, display a success message and reset the form.
+- Adds a footer with experiment and student details.
+
+Important concepts
+- Bootstrap CDN: imports Bootstrap styling and JavaScript.
+- Responsive navbar: navbar-expand-lg and collapse classes create a menu that can collapse on smaller screens.
+- Bootstrap grid and cards: row, col-md-4, card, card-body and utility classes structure the course cards.
+- Bootstrap utility classes: control colors, spacing, alignment, text and button appearance.
+- HTML form controls: labels, text input, email input and textarea.
+- HTML validation: required and minlength.
+- JavaScript event handling: addEventListener("submit", ...).
+- event.preventDefault(): stops the browser's default form submission.
+- textContent: displays the confirmation message as text.
+- this.reset(): clears the form controls after submission.
+
+Result
+A responsive university portal with a collapsible navigation menu, course cards, facility information and a contact form that displays a confirmation message. Keep style24.css alongside the HTML file; Bootstrap styling is loaded from the internet through its CDN.

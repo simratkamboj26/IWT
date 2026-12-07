@@ -1,0 +1,30 @@
+PRACTICAL 7 — STUDENT REGISTRATION FORM WITH VALIDATION
+
+Purpose
+This HTML program creates a student-registration form and uses built-in HTML form validation attributes.
+
+What the code does
+- Displays a university header and a registration-portal heading.
+- Creates a form with fields for full name, roll number, email, password, age, phone number, gender, course, semester and address.
+- Uses text, email, password, number, telephone, radio-button, select, textarea and checkbox controls.
+- Pre-fills the name and roll-number fields with example values.
+- Marks required fields using the required attribute.
+- Restricts the name length and allowed characters with minlength, maxlength and pattern.
+- Requires a ten-digit roll number and phone number through pattern attributes.
+- Restricts age to 16–35 and semester to 1–8 using min and max.
+- Requires acceptance of the terms checkbox.
+- Provides Register and Clear Form buttons.
+- Adds a footer identifying the portal and creator.
+
+Important HTML elements and concepts
+- <form action="#" method="get">: form container and submission method.
+- <label for="...">: associates labels with form controls by matching id values.
+- <input type="...">: creates different input controls.
+- radio inputs with the same name: allow one gender option to be selected.
+- <select> and <option>: course dropdown.
+- <textarea>: multi-line address input.
+- required, pattern, minlength, maxlength, min and max: built-in browser validation constraints.
+- submit and reset input types: form submission and clearing controls.
+
+Result
+A registration form that checks several entries in the browser before allowing submission.

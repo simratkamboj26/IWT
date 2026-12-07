@@ -1,0 +1,29 @@
+PRACTICAL 6 — STUDENT REGISTRATION FORM
+
+Purpose
+This HTML program creates a basic student-registration form for collecting personal and academic information.
+
+What the code does
+- Sets the document language, character encoding, viewport and browser-tab title.
+- Displays a university heading, registration-portal heading and campus location.
+- Creates a form using the POST method.
+- Provides fields for full name, roll number, email address, password and phone number.
+- Uses radio buttons so the user can select one gender option.
+- Uses checkboxes so the user can select multiple hobbies: Gaming, Coding, Reading and Technology.
+- Provides a dropdown list for selecting a course.
+- Provides a multi-line address field.
+- Adds Register and Clear Form controls.
+- Displays a footer with the portal name, creator and copyright year.
+
+Important HTML concepts
+- <form action="#" method="post">: defines the form and its submission method.
+- <label> and <input>: create labels and data-entry controls.
+- Input types text, email, password and tel: provide different kinds of input fields.
+- Radio buttons sharing the same name: allow one option to be selected.
+- Checkboxes: allow multiple hobby choices.
+- <select> and <option>: create a course dropdown.
+- <textarea>: accepts multi-line address text.
+- submit and reset input types: submit or clear the form.
+
+Result
+A basic student-registration form. This code does not include custom JavaScript validation or a server-side processing destination; it demonstrates the HTML form controls themselves.

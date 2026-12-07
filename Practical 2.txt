@@ -1,0 +1,29 @@
+PRACTICAL 2 — PERSONAL PROFILE WEBPAGE
+
+Purpose
+This HTML program creates a simple personal-profile webpage.
+
+What the code does
+- Declares an HTML5 document and sets the page language to English.
+- Sets the character encoding to UTF-8 and the viewport for responsive display.
+- Gives the browser tab the title “Simrat Kamboj | Personal Profile”.
+- Displays a main heading welcoming visitors to the profile.
+- Shows personal information in separate paragraphs: name, roll number, university, campus and course.
+- Adds an “About Me” section with a short introduction.
+- Uses an unordered list to display hobbies and interests.
+- Displays a career-goal paragraph.
+- Provides a hyperlink to the Chitkara University website that opens in a new tab.
+- Ends with a footer credit.
+
+Important HTML elements and concepts
+- <h1> and <h2>: headings at different levels.
+- <p>: paragraphs.
+- <b> and <strong>: bold emphasis.
+- <ul> and <li>: an unordered list and its list items.
+- <a href=...>: a hyperlink; target="_blank" requests a new tab.
+- <hr>: a horizontal thematic divider.
+- <footer>: footer content.
+- <meta charset> and viewport metadata: document encoding and mobile viewport settings.
+
+Result
+A structured personal-profile page with personal details, interests, a career goal and a university link.

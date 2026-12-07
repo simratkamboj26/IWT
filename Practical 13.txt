@@ -1,0 +1,25 @@
+PRACTICAL 13 — UNIVERSITY SERVICES PAGE
+
+Purpose
+This HTML program creates a university-services page with separate content cards for common campus facilities.
+
+What the code does
+- Links the external stylesheet style13.css.
+- Displays a header titled “Chitkara University Services” and a short introduction.
+- Places the service cards inside a main element with class="container".
+- Creates three div elements with class="card".
+- The cards describe the Library, Computer Lab and Sports Facility.
+- Each card contains a heading, a short description and a Learn More button.
+- Adds a footer with the creator's name and roll number.
+
+Important HTML and CSS concepts
+- External CSS linking through the link element.
+- Class attributes such as container and card allow CSS rules to target groups of elements.
+- <div> groups related content.
+- <h1> and <h2> provide heading hierarchy.
+- <p> provides descriptions.
+- <button> creates a button control.
+- <header>, <main> and <footer> provide page structure.
+
+Result
+A simple services page with three facility cards. The appearance and layout are supplied by style13.css.

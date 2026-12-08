@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client-Server Architecture</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 20px;
+      color: #1d2733;
+    }
+
+    h1 {
+      color: #174a7e;
+    }
+
+    section {
+      border: 1px solid #c7d4e0;
+      border-radius: 8px;
+      padding: 18px;
+      margin: 18px 0;
+    }
+
+    button {
+      background: #174a7e;
+      color: white;
+      border: 0;
+      padding: 10px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    input {
+      padding: 9px;
+      width: 65%;
+    }
+
+    pre {
+      background: #f2f5f8;
+      padding: 12px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h1>Client-Server Architecture</h1>
+  <p>
+    This browser acts as the client. Use the buttons to send HTTP requests
+    to the local server.
+  </p>
+
+  <section>
+    <h2>GET Request</h2>
+    <p>Fetch a greeting from the server.</p>
+    <button id="getButton">Send GET Request</button>
+    <pre id="getResult">GET response appears here.</pre>
+  </section>
+
+  <section>
+    <h2>POST Request</h2>
+    <p>Send a message from the browser to the server.</p>
+
+    <form id="postForm">
+      <input
+        id="message"
+        value="Hello from the browser"
+        aria-label="Message"
+      >
+      <button type="submit">Send POST Request</button>
+    </form>
+
+    <pre id="postResult">POST response appears here.</pre>
+  </section>
+
+  <script>
+    document
+      .getElementById("getButton")
+      .addEventListener("click", async () => {
+        const response = await fetch("/api/greeting?name=Student");
+        const data = await response.json();
+
+        document.getElementById("getResult").textContent =
+          JSON.stringify(data, null, 2);
+      });
+
+    document
+      .getElementById("postForm")
+      .addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const response = await fetch("/api/message", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            message: document.getElementById("message").value
+          })
+        });
+
+        const data = await response.json();
+
+        document.getElementById("postResult").textContent =
+          JSON.stringify(data, null, 2);
+      });
+  </script>
+</body>
+</html>
